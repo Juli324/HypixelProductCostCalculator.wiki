@@ -3,11 +3,10 @@ Zu einem genannten Item dazugehöriger profit oder
 Item mit meisten profit
 
 Profit eines Items herausfinden:
-Item Average Lowest BIN AH Sell Price (BINSELL) - Bazaar buy price aller komponenten (BP)
+Item Average Lowest BIN AH Sell Price (BINSELL) - Bazaar buy price aller komponenten (BUYPRICE)
 
 BINSELL herausfinden:
 1. JSON mit Sellprizes pullen.
-2. 
 
-BP herausfinden:
-
+BUYPRICE herausfinden:
+1. JSON mit BuyPrices pullen.
