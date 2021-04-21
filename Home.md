@@ -11,7 +11,7 @@ BINSELL herausfinden:
 3. In der JSON nach Item Suchen, BINSELL ausrechen und abspeichern.
 
 BUYPRICE herausfinden:
-1. JSON mit dem Rezept aus dem Dateisystem laden.
+1. JSON mit dem Rezept aus dem Internet Pullen.
 2. Aus dem JSON die Komponenten auslesen und nur die IDs der Kompononente abspeichern.
 3. JSON mit BuyPrices pullen.
 4. Wichtige Informationen aus dem JSON in ein Spezifiziert JSON schreiben.
