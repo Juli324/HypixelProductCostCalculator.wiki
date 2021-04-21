@@ -7,6 +7,8 @@ Item Average Lowest BIN AH Sell Price (BINSELL) - Bazaar buy price aller kompone
 
 BINSELL herausfinden:
 1. JSON mit Sellprizes pullen.
+2. Wichtige Informationen aus dem JSON in ein Spezifiziert JSON schreiben.
 
 BUYPRICE herausfinden:
 1. JSON mit BuyPrices pullen.
+2. Wichtige Informationen aus dem JSON in ein Spezifiziert JSON schreiben.
